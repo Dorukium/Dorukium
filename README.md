@@ -1,82 +1,79 @@
-<!-- DORUKIUM GITHUB PROFIL README -->
+<!-- DORUKIUM GITHUB PROFILE README — v3 (Calm & Elegant) -->
 
-<h1 align="center" style="font-family: 'Fira Code', monospace; color:#00FF41;">
-  Dorukium
-</h1>
+<div align="center">
 
-<p align="center">
-  <em>Fikirleri kodla hayata geçirmeyi seven bir geliştiriciyim.</em><br>
-  <em>Sade, işlevli ve anlaşılır kodlama yapıyorum.</em>
-</p>
+<samp>
+  <b>Dorukium</b> &bull; Oyun, Modül ve Algoritma Geliştiricisi
+</samp>
 
----
-<p align="center">
-  <img src="https://github.com/Dorukium/Dorukium/blob/0027a5fc98e7d39e6d5f6afa9a7ce37f4a04ce41/gokturk1.png" alt="Göktürk 1" width="520">
-</p>
+<br><br>
 
-### 💡 Hakkımda
-- 🎮 Şu anda **MadalyonMC** projesi üzerinde çalışıyorum.  
-  > Web sitesi şu anda aktif değil: [madalyonmc.com](https://madalyonmc.com)  
-- ☕ Genellikle **PHP**, **React**, **HTML/CSS** ve **Java** ile projeler geliştiriyorum.  
-- 📂 Basit fikirleri projelere dönüştürmeyi seviyorum.
+<em>Kod yazmayı bir hobi ve başkalarının işini kolaylaştıran dijital araçlar üretmek olarak görüyorum.</em>
+
+<br><br>
+
+<img src="https://raw.githubusercontent.com/Dorukium/Dorukium/main/gokturk1.png" alt="Göktürkçe" width="480">
+
+</div>
 
 ---
 
-### 🧠 Teknolojiler
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=php,cs,html,css,react,java" />
+### 🌐 Hakkımda
+
+* **Oyun & Sistemler:** Performans odaklı strateji oyunları ve sunucu altyapıları geliştiriyorum. Şu sıralar Rust ve Slint ile yüksek optimize bir grand strategy oyunu üzerine çalışıyorum.
+* **Web & Portlar:** Kurumlar için modern web çözümleri ve özel mod/yazılım portları üretiyorum.
+* **Amacım:** Kodlamayı kendi eğlencem ve birinin benim ürünlerimi kullanmasını sağlamak adına yapıyor ve seviyorum.
+---
+
+### ⚡ Şu An Üzerinde Çalıştıklarım
+
+* **ROC** — Rust ve Slint tabanlı, yüksek optimizasyonlu grand strategy oyunu. *(Geliştirme aşamasında)*
+* **MadalyonMC** — Özgün mekaniklere sahip MMORPG Minecraft sunucu altyapısı ve sistemleri. 
+  > *Not: "Kapılar henüz kapalı, dünya hâlâ dövülüyor."* ⚒️ ([madalyonmc.com](https://madalyonmc.com))
+
+<details>
+<summary><b>🔒 Kapalı Kaynak & Özel Projelerim (Tıklayın)</b></summary>
+<br>
+Herkese açık paylaşmadığım, aktif olarak kullandığım projelerim:
+<br><br>
+&bull; Onlarca özel Minecraft plugini ve oyun içi mekanik sistemleri.<br>
+&bull; Kendi geliştirdiğim Minecraft yönetim paneli (management panel).<br>
+&bull; Özel MCP sunucuları ve otomasyon araçları.
+</details>
+
+---
+
+### 🛠️ Teknolojiler
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=rust,java,php,cs,react,html,css,js,python&theme=dark" alt="Tech Stack" />
+  <br>
+  <img src="https://img.shields.io/badge/Slint_UI-2379F4?style=flat-square&logoColor=white" alt="Slint" />
 </p>
 
 ---
 
 ### 📊 İstatistikler
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dorukium&show_icons=true&theme=github_dark&hide_title=true&hide_rank=true&include_all_commits=true" height="150"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Dorukium&theme=github-dark&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Dorukium&show_icons=true&theme=github_dark&hide_title=true&hide_rank=true&include_all_commits=true&hide_border=true" height="140" alt="Stats"/>
+  <img src="https://streak-stats.demolab.com?user=Dorukium&theme=github-dark&hide_border=true" height="140" alt="Streak"/>
 </p>
 
 ---
 
-### 🔥 Katkı Haritası
-![Doruk’s GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Dorukium&bg_color=0D1117&color=00C2FF&line=00C2FF&point=FFFFFF&area=true&area_color=1C2128)
+### ✉️ İletişim
 
----
-
-### 🔍 Göz At
 <p align="center">
-  <a href="https://github.com/Leralix/Towns-and-Nations">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Dorukium&repo=Towns-And-Nations&theme=github_dark" />
-  </a>
-  <a href="https://github.com/Dorukium/Kleinanzeigen-App">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/pin/?username=Dorukium&repo=kleinanzeigen-app&theme=github_dark" />
-  </a>
-</p>
-
----
-
-### 📂 Öne Çıkanlar
-<ul>
-  <li><b>MadalyonMC</b> – Türkiye’nin ilk ve tek özgün MMORPG sunucusu. Şu anda geliştirme aşamasında.</li>
-  <li><b>Minecraft Pluginleri</b> – Sunucu sistemleri ve oyun-içi mekanikler üzerine özel geliştirmeler.</li>
-</ul>
-
----
-
-### 🌐 Ulaşım
-<p align="center">
+  <!-- ✏️ Mail adresini kendi adresinle değiştir -->
   <a href="mailto:dorukium@email.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://discord.com/users/Dorukium">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white"/>
-  </a>
-  <a href="https://steamcommunity.com/id/Dorukium">
-    <img src="https://img.shields.io/badge/Steam-000000?style=flat-square&logo=steam&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Mail-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Gmail"/>
   </a>
 </p>
 
 ---
 
-<p align="center">
-  <sub>🩶 Bütün ümidim gençliktedir 🩶</sub>
-</p>
+<div align="center">
+  <sub>🇹🇷 Türk'üm, doğruyum, çalışkanım.</sub><br>
+  <sub>🩶 Bütün ümidim gençliktedir. — M. K. Atatürk 🩶</sub>
+</div>
